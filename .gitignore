@@ -1,0 +1,40 @@
+# Downloaded and generated artifacts
+data/
+outputs/
+analysis/outputs/
+**/results.jsonl
+**/prompts.jsonl
+**/results_**.jsonl
+**/prompts_**.jsonl
+**/results.checkpoint.json
+*_eval_log.json
+
+# Upstream baseline checkouts (see external_methods/README.md)
+external_methods/*/repo/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.eggs/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Scratch
+tmp/
+tmp_*/
+*.log
